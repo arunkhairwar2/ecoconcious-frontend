@@ -1,0 +1,20 @@
+@import "tailwindcss";
+@keyframes marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: inline-block;
+  white-space: nowrap;
+  animation: marquee 5s linear infinite;
+}
+
+.navLink:hover {
+  text-decoration: 2px white underline;
+  text-underline-offset: 2px;
+}
