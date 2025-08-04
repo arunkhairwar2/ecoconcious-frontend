@@ -1,4 +1,4 @@
-function HomePageFooter() {
+function HomePageStickyFooter() {
   return (
     <div className="h-9 bg-[#0f2e16] flex justify-center items-center text-white text-xl font-serif gap-2">
       <p>Ecocoin | </p>
@@ -11,4 +11,4 @@ function HomePageFooter() {
   );
 }
 
-export default HomePageFooter;
+export default HomePageStickyFooter;

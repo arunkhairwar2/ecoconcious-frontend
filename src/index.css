@@ -18,3 +18,7 @@
   text-decoration: 2px white underline;
   text-underline-offset: 2px;
 }
+
+#root {
+  background-color: rgb(236, 243, 233);
+}
